@@ -1,0 +1,26 @@
+
+#coca{
+   color: #FFFFFF;
+   display: block;
+   float: left;
+   padding: 1em 1.5em;
+   background: #171313;
+   box-shadow: inset 0px -2px 0px 0px rgba(0,0,0,0.25);
+   text-decoration: none;
+   font-size: .90em;
+
+}
+
+
+li{
+   color: #FFFFFF;
+   font-size: 15pt;
+   text-decoration: none;
+
+}
+
+li:hover {
+        text-decoration: underline; /* Subrayar solo al pasar el mouse */
+        color: purple;
+    }
+

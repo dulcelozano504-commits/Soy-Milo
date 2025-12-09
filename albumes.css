@@ -1,0 +1,64 @@
+/*Estilo para la seccion que muestra el contenido*/
+#seccion{
+margin-top: 2em;
+width:1150px;
+padding: 20px 20px;
+background:#484052;
+height:290px;
+
+}
+#seccion1{
+margin-top: 2em;
+width:1150px;
+padding: 20px 20px;
+background:#484052;
+height:370px;
+}
+#seccion2{
+margin-top: 2em;
+width:1150px;
+padding: 20px 20px;
+background:#484052;
+height:420px;
+}
+#seccion3{
+margin-top: 2em;
+width:1150px;
+padding: 20px 20px;
+background:#484052;
+height:330px;
+
+}
+#seccion4{
+margin-top: 2em;
+width:1150px;
+padding: 20px 20px;
+background:#484052;
+height:540px;
+
+}
+
+
+
+/*Estilo para la imagen que se encuentra dentro de las secciones*/
+#imagen0{
+margin-top: 1em;
+width:250px;
+height:250px;
+text-align:center;
+}
+
+/*Estilo para el titulo dentro de la seccion*/
+#subtitulo2{
+font-family: cursive;
+font-size:25px;
+color:#B39FC2;
+}
+/*Estilo para el texto del lado derecho*/
+#ladoderecho{
+margin: -50px 20px 0px 0px;
+float:right;
+width: 65%;
+text-align:justify;
+color:#B39FC2;
+}

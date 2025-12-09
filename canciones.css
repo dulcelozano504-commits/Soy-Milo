@@ -1,0 +1,104 @@
+#izquierda{
+ width: 38%; 
+ float: left; 
+ margin-left: 8%; 
+} 
+
+ #derecha{ 
+ width: 38%; 
+ float: left; 
+ margin-left: 8%; 
+} 
+ 
+#izquiSuperior{ 
+ position: relative; 
+ padding: auto; 
+ z-index: 10; 
+ text-align: center;
+} 
+
+#izquierdaMedio{ 
+position: relative; 
+ padding: auto; 
+ z-index: 10; 
+ text-align: center;
+} 
+
+#izquierdaBajo{ 
+ position: relative; 
+ padding-bottom: 10px; 
+ padding-left: 2px; 
+ z-index: 10; 
+ text-align: center;
+ } 
+
+#derechaSuperior{ 
+ position: relative; 
+ padding: auto; 
+ z-index: 10; 
+ text-align: center;
+} 
+
+#derechaMedio{ 
+position: relative; 
+ padding: auto; 
+ z-index: 10; 
+ text-align: center;
+} 
+
+#derechaBajo{ 
+ position: relative; 
+ padding-bottom: 10px; 
+ padding-left: 2px; 
+ z-index: 10; 
+ text-align: center; 
+ } 
+
+
+
+ #izquiSuperior img {
+ 	margin-top: 0em; 
+    width: 300px; 
+    height: 300px; 
+ 	text-align: center; 
+ } 
+
+ #izquierdaMedio img {
+ 	margin-top: 0em; 
+    width: 300px; 
+    height: 300px; 
+ 	text-align: center; 
+ } 
+
+ #izquierdaBajo img {
+ 	margin-top: 0em; 
+    width: 300px; 
+    height: 300px; 
+ 	text-align: center; 
+ } 
+
+ #derechaSuperior img {
+ 	margin-top: 0em; 
+    width: 300px; 
+    height: 300px; 
+ 	text-align: center; 
+ } 
+
+ #derechaMedio img {
+ 	margin-top: 0em; 
+    width: 300px; 
+    height: 300px; 
+ 	text-align: center; 
+ } 
+
+
+ #derechaBajo img {
+ 	margin-top: 0em; 
+    width: 300px; 
+    height: 300px; 
+ 	text-align: center; 
+ } 
+
+
+ 
+
